@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Atiq Ur Rehman | Creative Designer & Full-Stack Developer</title>
+    <meta name="title" content="Atiq Ur Rehman | Creative Designer & Full-Stack Developer">
+    <meta name="description" content="Portfolio of Atiq Ur Rehman. Professional Shopify store creator, app developer, and cinematic social media content specialist. Discover premium digital solutions.">
+    <meta name="keywords" content="Atiq Ur Rehman, Graphic Designer, Shopify Expert, App Developer, Social Media Content, Cinematic Design, Full-Stack Developer, Karachi Designer">
+    <meta name="author" content="Atiq Ur Rehman">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://atiqr00999.github.io/">
+    <meta property="og:title" content="Atiq Ur Rehman | Creative Designer & Developer">
+    <meta property="og:description" content="Premium Shopify, App Development, and Cinematic Design services.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=1200&q=80">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-black: #0A0A0A;
+            --card-bg: #121212;
+            --accent-silver: #C0C2C9;
+            --text-gray: #A0A0A0;
+            --pure-white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-black);
+            color: var(--pure-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* --- PRELOADER --- */
+        #loader-wrapper {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 1s ease;
+        }
+
+        .loader-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            color: #FFFFFF;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 1; }
+        }
+
+        body.loaded #loader-wrapper {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(0,0,0,0.85), var(--bg-black)), 
+                        url('https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2rem, 7vw, 4.5rem);
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: var(--pure-white);
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            color: var(--accent-silver);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+
+        .cta-button {
+            padding: 16px 45px;
+            border: 1px solid var(--accent-silver);
+            background: transparent;
+            color: var(--pure-white);
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 2px;
+            transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .cta-button:hover {
+            background: var(--pure-white);
+            color: var(--bg-black);
+            transform: scale(1.05);
+        }
+
+        /* --- SERVICES GRID --- */
+        .container {
+            max-width: 1200px;
+            margin: 100px auto;
+            padding: 0 30px;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 50px;
+            border-left: 3px solid var(--accent-silver);
+            padding-left: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #1A1A1A;
+            transition: 0.5s ease;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            border-color: var(--accent-silver);
+            transform: translateY(-10px);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            filter: grayscale(100%);
+            transition: 0.6s ease;
+        }
+
+        .card:hover .card-image {
+            filter: grayscale(0%);
+            transform: scale(1.1);
+        }
+
+        .card-content {
+            padding: 35px;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--pure-white);
+            text-transform: uppercase;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+        }
+
+        .card p {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        /* --- CONTACT SECTION --- */
+        .contact-section {
+            background: #080808;
+            padding: 100px 20px;
+            text-align: center;
+            border-top: 1px solid #111;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .contact-links a {
+            color: var(--accent-silver);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .contact-links a:hover {
+            color: var(--pure-white);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            font-size: 0.7rem;
+            color: #333;
+            letter-spacing: 3px;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .contact-links { flex-direction: column; gap: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loader-wrapper">
+        <div class="loader-text">ATIQ UR REHMAN</div>
+    </div>
+
+    <section class="hero">
+        <h1>ATIQ UR REHMAN</h1>
+        <p class="subtitle">Creative Designer | Full-Stack Developer</p>
+        <a href="#projects" class="cta-button">View Portfolio</a>
+    </section>
+
+    <div class="container" id="projects">
+        <h2 class="section-title">Core Expertise</h2>
+        <div class="services-grid">
+            
+            <div class="card">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1542744094-3a31f272c490?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3>Social Media Content</h3>
+                    <p>Cinematic visuals and short-form 4K video editing designed for premium brand engagement.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3>Website Development</h3>
+                    <p>Clean, fast, and fully responsive websites built with modern UI/UX principles.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1523475496153-3d6cc0f0bf19?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3>Shopify Store Creation</h3>
+                    <p>E-commerce setup with custom theme modifications and sales optimization for global brands.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1551288049-bbbda536339a?auto=format&fit=crop&w=600&q=80');"></div>
+                <div class="card-content">
+                    <h3>App Creator</h3>
+                    <p>Building functional mobile app concepts that blend high-end design with technical logic.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="contact-section">
+        <h2 style="letter-spacing: 5px; text-transform: uppercase;">Connect With Me</h2>
+        <div class="contact-links">
+            <a href="mailto:Atiqr00999@gmail.com">Email</a>
+            <a href="https://wa.me/923302820612">WhatsApp</a>
+            <a href="https://instagram.com/Atiq_ur_rehman22">Instagram</a>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 ATIQ UR REHMAN. ALL RIGHTS RESERVED.
+    </footer>
+
+    <script>
+        window.addEventListener('load', function() {
+            setTimeout(() => {
+                document.body.classList.add('loaded');
+            }, 600); // Slight delay for the cinematic effect
+        });
+    </script>
+
+</body>
+</html>
